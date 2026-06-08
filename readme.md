@@ -69,7 +69,7 @@ git clone https://github.com/Jlsnet0/solucao-RAG.git
 Acesse a pasta:
 
 ```bash
-cd nome-do-projeto
+cd solucao-RAG
 ```
 
 Crie um ambiente virtual:
