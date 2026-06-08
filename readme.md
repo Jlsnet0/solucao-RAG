@@ -63,7 +63,7 @@ Resposta ao Usuário
 Clone o repositório:
 
 ```bash
-git clone [<url-do-repositorio>](https://github.com/Jlsnet0/solucao-RAG.git)
+git clone https://github.com/Jlsnet0/solucao-RAG.git
 ```
 
 Acesse a pasta:
