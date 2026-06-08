@@ -1,0 +1,37 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# Environment Variables
+
+.env
+
+# Jupyter Notebook
+
+*.ipynb
+
+# ChromaDB
+
+chroma_db/
+
+# Streamlit
+
+.streamlit/
+
+# VS Code
+
+.vscode/
+
+# Sistema Operacional
+
+.DS_Store
+Thumbs.db
